@@ -2,7 +2,10 @@
 
 ### Tools
 
-* Add Opus support: https://hydrogenaud.io/index.php/topic,113009.0.html
+* Add Opus support: 
+    * https://hydrogenaud.io/index.php/topic,113009.0.html
+    * https://sourceforge.net/projects/muldersoft/files/Opus%20Tools/
+    * http://forum.doom9.org/showthread.php?p=1784913#post1784913
 * Add lossyWAV support: https://hydrogenaud.io/index.php/topic,112649.0.html
 * Add support for tag transfer.
 
