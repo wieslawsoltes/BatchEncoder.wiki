@@ -3,10 +3,13 @@
 ### Tools
 
 * Add Opus support: 
+    * https://wiki.xiph.org/Opus_Recommended_Settings
+    * http://wiki.hydrogenaud.io/index.php?title=Opus
     * https://hydrogenaud.io/index.php/topic,113009.0.html
     * https://sourceforge.net/projects/muldersoft/files/Opus%20Tools/
     * http://forum.doom9.org/showthread.php?p=1784913#post1784913
-* Add lossyWAV support: https://hydrogenaud.io/index.php/topic,112649.0.html
+* Add lossyWAV support:
+    * https://hydrogenaud.io/index.php/topic,112649.0.html
 * Add support for tag transfer.
 
 ### Decoders
