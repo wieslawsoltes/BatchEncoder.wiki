@@ -2,9 +2,9 @@
 
 ### Tools
 
+* Add Opus support: https://hydrogenaud.io/index.php/topic,113009.0.html
 * Add lossyWAV support: https://hydrogenaud.io/index.php/topic,112649.0.html
-* Add Opus support: https://hydrogenaud.io/index.php/topic,113005.0.html
-* Add support for tags.
+* Add support for tag transfer.
 
 ### Decoders
 
@@ -14,7 +14,7 @@
 
 ### Worker
 
-* Multi-cpu/multi-core support.
+* Add option for multi-cpu/multi-core support.
 
 ### Installer
 
