@@ -8,6 +8,9 @@
     * https://hydrogenaud.io/index.php/topic,113009.0.html
     * https://sourceforge.net/projects/muldersoft/files/Opus%20Tools/
     * http://forum.doom9.org/showthread.php?p=1784913#post1784913
+* Add qaac support:
+    * https://sites.google.com/site/qaacpage/home
+    * https://sites.google.com/site/qaacpage/cabinet
 * Add lossyWAV support:
     * https://hydrogenaud.io/index.php/topic,112649.0.html
 * Add support for tag transfer.
