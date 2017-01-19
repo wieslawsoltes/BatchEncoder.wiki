@@ -103,11 +103,41 @@
 * Windows 32-bit 5.100: http://losslessaudio.org/Downloads/A1C0/5100/Win/OptimFROG_Win_x86_5100.zip
 * Windows 64-bit 5.100: http://losslessaudio.org/Downloads/A1C0/5100/Win/OptimFROG_Win_x64_5100.zip
 
-### qaac
+### The True Audio (TTA) codec is a free, simple, realtime lossless audio compressor
 
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=TTA
+* Website: http://tausoft.org/wiki/True_Audio_Codec_Overview
+* Downloads: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/
+* ttaenc-3.4.1: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/ttaenc-3.4.1.zip/download
+* tta-2.3-32bit: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-32bit.zip/download
+* tta-2.3-32bit-sse4: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-32bit-sse4.zip/download
+* tta-2.3-64bit: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-64bit.zip/download
+* tta-2.3-64bit-sse4: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-64bit-sse4.zip/download
+
+### TAK ((T)om's lossless (A)udio (K)ompressor)
+
+* Website: http://www.thbeck.de/Tak/Tak.html
+* Downloads: http://www.thbeck.de/Tak/Tak.html
+* TAK_2.3.0: http://www.thbeck.de/Download/TAK_2.3.0.zip
+* Forum: https://hydrogenaud.io/index.php/topic,101386.0.html
+
+### Nero AAC is a high-quality LC and HE AAC codec
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=Nero_AAC
+* Downloads: http://www.videohelp.com/software/Nero-AAC-Codec
+* NeroAACCodec-1.5.4: http://www.videohelp.com/download/NeroAACCodec-1.5.4.zip
+
+### qaac is a command line AAC/ALAC encoder frontend based on Apple encoder
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=Apple_AAC
 * Website: https://sites.google.com/site/qaacpage/home
-* https://sites.google.com/site/qaacpage/cabinet
+* Downloads: https://sites.google.com/site/qaacpage/cabinet
+* qaac_2.62: https://sites.google.com/site/qaacpage/cabinet/qaac_2.62.zip?attredirects=0&d=1
 
-###  lossyWAV
+### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
 
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
+* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
 * Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
