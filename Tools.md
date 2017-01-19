@@ -19,7 +19,7 @@
 
 * Website: https://musepack.net/index.php?pg=home
 * Downloads: https://musepack.net/index.php?pg=win
-* Musepack SV8 tools: https://musepack.net/pictures/save.png
+* Musepack SV8 tools: https://files.musepack.net/windows/musepack_windows_2009-04-02.zip
 
 ### FAAC is an MPEG-4 and MPEG-2 AAC encoder.
 
