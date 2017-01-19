@@ -64,7 +64,7 @@
 * Downloads: http://rarewares.org/ogg-oggdec.php
 * oggdec v1.10.1: http://www.rarewares.org/files/ogg/oggdecV1.10.1.zip
 
-### Aften is an audio encoder which generates compressed audio streams based on ATSC A/52 specification.
+### Aften is an audio encoder based on ATSC A/52 specification.
 
 * Website: http://aften.sourceforge.net/
 * Sources: https://sourceforge.net/projects/aften/
