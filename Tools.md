@@ -44,7 +44,7 @@
 * Forum: https://hydrogenaud.io/index.php/topic,113009.0.html
 * Forum: http://forum.doom9.org/showthread.php?p=1784913#post1784913
 
-### Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed audio format
+### Ogg Vorbis is a general-purpose compressed audio format
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Oggenc
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=AoTuV
