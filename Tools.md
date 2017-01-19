@@ -1,3 +1,10 @@
+### SSRC - High Quality Audio Sampling Rate Converter
+
+* Website: http://shibatch.sourceforge.net/
+* Sources: https://github.com/shibatch/SSRC
+* Windows(64bit) executable: http://shibatch.sourceforge.net/download/ssrc-1.33.tar.gz
+* Windows(32bit) executable: http://shibatch.sourceforge.net/download/ssrc-1.30.tgz
+
 ### Opus
 
 * https://wiki.xiph.org/Opus_Recommended_Settings
