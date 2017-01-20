@@ -22,6 +22,7 @@
 ### Installer
 
 * Create installer for command-line tools.
+* Create .pdf version of README.md.
 
 ### UI
 
