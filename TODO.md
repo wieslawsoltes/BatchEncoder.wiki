@@ -1,14 +1,13 @@
 ### Progress
 
-* Add progress support for multi-threaded worker.
 * Fix GetProgress for SSRC.
 
 ### Tools
 
 * Add qaac support.
 * Add lossyWAV support.
-* Add support for tag transfer.
 * Test all encoder and decoder tool combinations.
+* Add support for tag transfer.
 
 ### Installer
 
