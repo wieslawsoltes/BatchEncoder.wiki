@@ -6,6 +6,8 @@
 
 * Add qaac support.
 * Add lossyWAV support.
+* Add ffmpeg support (encoder AC3, decoder DTS-HD, TrueHD, E-AC3, AC3 and other).
+* Deprecate Aften and use ffmpeg for AC3 encoding/decoding.
 * Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
 
