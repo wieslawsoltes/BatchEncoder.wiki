@@ -1,6 +1,7 @@
 ### Progress
 
 * Fix GetProgress for SSRC.
+* When trans-coding on decode pass sum the decode+encode passes as one in the total progress-bar.
 
 ### Tools
 
