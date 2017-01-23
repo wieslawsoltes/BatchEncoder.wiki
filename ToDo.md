@@ -4,6 +4,7 @@
 
 ### Tools
 
+* Update tool formats attribute to include all supported input extensions.
 * Add qaac support.
 * Add lossyWAV support.
 * Add ffmpeg support (encoder AC3, decoder DTS-HD, TrueHD, E-AC3, AC3 and other).
