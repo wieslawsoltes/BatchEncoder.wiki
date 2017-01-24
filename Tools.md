@@ -131,6 +131,7 @@
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Apple_AAC
 * Website: https://sites.google.com/site/qaacpage/home
+* Sources: https://github.com/nu774/qaac
 * Downloads: https://sites.google.com/site/qaacpage/cabinet
 * qaac_2.62: https://sites.google.com/site/qaacpage/cabinet/qaac_2.62.zip?attredirects=0&d=1
 
