@@ -13,6 +13,10 @@
 * Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
 
+### download.ps1
+
+* Add download FFmpeg for Windows.
+
 ### Installer
 
 * Create installer for command-line tools.
