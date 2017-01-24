@@ -13,10 +13,6 @@
 * Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
 
-### download.ps1
-
-* Add download FFmpeg for Windows.
-
 ### Installer
 
 * Create installer for command-line tools.
@@ -27,3 +23,7 @@
 * Fix decoder output format selected (currently crashes).
 * DEC_AC3 is not working because no AC3 decoder is included in Aften.
 * DEC_TAK is not working because TAK decoder is using pipes and the console output does not work.
+
+### Worker
+
+* Remove special case for wavpack and wvunpack when reading console text.
