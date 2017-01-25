@@ -108,7 +108,6 @@
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=TTA
 * Website: http://tausoft.org/wiki/True_Audio_Codec_Overview
 * Downloads: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/
-* ttaenc-3.4.1: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/ttaenc-3.4.1.zip/download
 * tta-2.3-32bit: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-32bit.zip/download
 * tta-2.3-32bit-sse4: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-32bit-sse4.zip/download
 * tta-2.3-64bit: https://sourceforge.net/projects/tta/files/tta/ttaenc-win/tta-2.3-64bit.zip/download
