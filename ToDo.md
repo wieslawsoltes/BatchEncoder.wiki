@@ -1,3 +1,7 @@
+### Wine
+
+* Investigate possibility of using https://www.winehq.org/docs/winelib-guide/mfc for Linux builds
+
 ### Progress
 
 * Fix GetProgress for SSRC.
