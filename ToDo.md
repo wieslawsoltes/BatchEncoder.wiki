@@ -25,7 +25,3 @@
 ### Worker
 
 * Use write pipes for trans-coding whenever possible.
-
-### Wine
-
-* Investigate possibility of using https://www.winehq.org/docs/winelib-guide/mfc for Linux builds.
