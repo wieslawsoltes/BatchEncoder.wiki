@@ -6,11 +6,10 @@
 
 * Add qaac support (all supported  formats).
 * Add ffmpeg encoder support (AC3 and other supported codecs).
-* Add ffmpeg decoder support (AC3, DTS-HD, TrueHD, E-AC3 and other supported codecs).
+* Add ffmpeg decoder support (DTS-HD, TrueHD, E-AC3 and other supported codecs).
 * Add lossyWAV support.
 * Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
-* Fix TAK decoder (TAK decoder is using pipes and the console output does not work).
 
 ### Progress
 
@@ -25,3 +24,4 @@
 ### Worker
 
 * Use write pipes for trans-coding whenever possible.
+* Test all combination of use read/write pipes and console output.
