@@ -7,6 +7,7 @@
 * Add qaac support (all supported  formats).
 * Add ffmpeg encoder support (AC3 and other supported codecs).
 * Add ffmpeg decoder support (DTS-HD, TrueHD, E-AC3 and other supported codecs).
+* Add ffmpeg decoder support for video files.
 * Add lossyWAV support.
 * Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
