@@ -2,3 +2,4 @@
 * [Links](https://github.com/wieslawsoltes/BatchEncoder/wiki/Links)
 * [ToDo](https://github.com/wieslawsoltes/BatchEncoder/wiki/ToDo)
 * [Tools](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools)
+* [Videos](https://github.com/wieslawsoltes/BatchEncoder/wiki/Videos)
