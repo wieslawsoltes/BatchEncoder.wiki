@@ -135,14 +135,6 @@
 * Downloads: https://sites.google.com/site/qaacpage/cabinet
 * qaac_2.62: https://sites.google.com/site/qaacpage/cabinet/qaac_2.62.zip?attredirects=0&d=1
 
-### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
-
-* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
-* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
-* Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
-* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
-* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
-
 ### FFmpeg is a complete, cross-platform solution to record, convert and stream audio and video
 
 * Website: https://ffmpeg.org/
@@ -151,3 +143,11 @@
 * Downloads: https://ffmpeg.zeranoe.com/builds/
 * ffmpeg-3.2.2-win32: https://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-3.2.2-win32-static.zip
 * ffmpeg-3.2.2-win64: https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-3.2.2-win64-static.zip
+
+### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
+* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
+* Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
