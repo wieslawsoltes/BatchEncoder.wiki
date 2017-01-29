@@ -17,7 +17,7 @@
 
 * Add qaac support (all supported  formats).
 
-## vNext
+## 1.1
 
 **UI**
 
@@ -26,19 +26,32 @@
 
 **Worker**
 
-* Use write pipes for trans-coding whenever possible.
+* Use write pipes for trans-coding whenever possible (requires tool support for input/output pipes).
 
 **Progress**
 
-* Get two-pass progress for SSRC using GetProgress.
+* Fix two-pass progress for SSRC using GetProgress.
 
 **Tools**
 
-* Add support for tag transfer.
-* Add support for chaining more that one tool together for each item (processing list associated with each item), can be used for re-sampling before encoding or tag transfer or other DSP processing.
-* Add ffmpeg encoder support (all supported audio codecs).
-* Add ffmpeg decoder support (all supported audio codecs).
-* Add ffmpeg decoder support for video files.
+* Add ffmpeg encoder support (most of popular and supported audio codecs).
+* Add ffmpeg decoder support (most of popular and supported audio codecs).
+* Add ffmpeg decoder support (for selected video containers audio streams).
+
+**Installer**
+
+## v2.0
+
+**UI**
+
+**Worker**
+
+**Progress**
+
+**Tools**
+
+* Add support for chaining tools together for each item (processing list associated with each item), can be used for re-sampling before encoding or tag transfer or other DSP processing.
+* Add support for tags transfer.
 * Add lossyWAV support.
 
 **Installer**
