@@ -9,17 +9,17 @@
 
 ### Progress
 
-* Fix GetProgress for SSRC.
-* When trans-coding on decode pass sum the decode+encode passes as one in the total progress-bar.
+* When trans-coding sum the decode+encode passes as one for the status progress.
+* Get two-pass progress for SSRC using GetProgress.
 
 ### Tools
 
+* Test all encoder and decoder tool combinations.
 * Add qaac support (all supported  formats).
 * Add ffmpeg encoder support (AC3 and other supported codecs).
 * Add ffmpeg decoder support (DTS-HD, TrueHD, E-AC3 and other supported codecs).
 * Add ffmpeg decoder support for video files.
 * Add lossyWAV support.
-* Test all encoder and decoder tool combinations.
 * Add support for tag transfer.
 
 ### Installer
