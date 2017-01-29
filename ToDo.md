@@ -14,6 +14,7 @@
 
 ### Tools
 
+* Add support for chaining more that one tool together for each item (processing list associated with each item), can be used for re-sampling before encoding or tag transfer or other DSP processing.
 * Test all encoder and decoder tool combinations.
 * Add qaac support (all supported  formats).
 * Add ffmpeg encoder support (AC3 and other supported codecs).
