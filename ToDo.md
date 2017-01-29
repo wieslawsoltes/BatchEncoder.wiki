@@ -1,13 +1,13 @@
 ## v1.0
 
+**UI**
+
+* Ensure visible item in multi-threaded mode (keep track of highest item index).
+
 **Worker**
 
 * Test all combination of use read/write pipes and console output.
 * Test all encoder and decoder tool combinations for encoding, decoding and transcoding.
-
-**UI**
-
-* Ensure visible item in multi-threaded mode (keep track of highest item index).
 
 **Progress**
 
