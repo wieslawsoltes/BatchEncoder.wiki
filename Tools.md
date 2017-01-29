@@ -130,6 +130,7 @@
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Apple_AAC
 * Website: https://sites.google.com/site/qaacpage/home
+* Command-line: https://github.com/nu774/qaac/wiki/Command-Line-Options
 * Sources: https://github.com/nu774/qaac
 * Downloads: https://sites.google.com/site/qaacpage/cabinet
 * qaac_2.62: https://sites.google.com/site/qaacpage/cabinet/qaac_2.62.zip?attredirects=0&d=1
@@ -145,6 +146,7 @@
 ### FFmpeg is a complete, cross-platform solution to record, convert and stream audio and video
 
 * Website: https://ffmpeg.org/
+* Command-line: https://ffmpeg.org/ffmpeg.html
 * Sources: https://ffmpeg.org/download.html#get-sources
 * Downloads: https://ffmpeg.zeranoe.com/builds/
 * ffmpeg-3.2.2-win32: https://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-3.2.2-win32-static.zip
