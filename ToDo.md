@@ -1,15 +1,3 @@
-## v1.0
-
-**UI**
-
-**Worker**
-
-**Progress**
-
-**Tools**
-
-**Installer**
-
 ## 1.1
 
 **UI**
