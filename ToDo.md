@@ -4,9 +4,6 @@
 
 **Worker**
 
-* Test all combination of use read/write pipes and console output.
-* Test all encoder and decoder tool combinations for encoding, decoding and transcoding.
-
 **Progress**
 
 * When trans-coding sum the decode+encode passes as one for the status progress.
