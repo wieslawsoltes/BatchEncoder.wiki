@@ -2,8 +2,6 @@
 
 **UI**
 
-* Ensure visible item in multi-threaded mode (keep track of highest item index).
-
 **Worker**
 
 * Test all combination of use read/write pipes and console output.
@@ -29,6 +27,7 @@
 * Add drag and drop support for *.presets file in configure presets dialog.
 * Add load and save Format to Configure formats dialog.
 * Add option to open and edit Presets from Configure formats dialog.
+* Add option to enable/disable ensure visible item in items list.
 
 **Worker**
 
