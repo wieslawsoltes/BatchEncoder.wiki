@@ -6,8 +6,6 @@
 
 **Progress**
 
-* When trans-coding sum the decode+encode passes as one for the status progress.
-
 **Tools**
 
 * Add qaac support (all supported  formats).
@@ -33,6 +31,7 @@
 **Progress**
 
 * Fix two-pass progress for SSRC using GetProgress.
+* When trans-coding sum the decode+encode passes as one for the status progress.
 
 **Tools**
 
