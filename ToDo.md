@@ -8,8 +8,6 @@
 
 **Tools**
 
-* Add qaac support (all supported  formats).
-
 **Installer**
 
 ## 1.1
