@@ -23,6 +23,10 @@
 
 **UI**
 
+* Add drag and drop support for *.items, *.formats, *.format, *.options and *.presets files in main dialog.
+* Add drag and drop support for *.formats and *.format files in configure formats dialog.
+* Add drag and drop support for *.exe and *.progress (and *.dll) files in configure formats dialog.
+* Add drag and drop support for *.presets file in configure presets dialog.
 * Add load and save Format to Configure formats dialog.
 * Add option to open and edit Presets from Configure formats dialog.
 
