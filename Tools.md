@@ -120,6 +120,12 @@
 * TAK_2.3.0: http://www.thbeck.de/Download/TAK_2.3.0.zip
 * Forum: https://hydrogenaud.io/index.php/topic,101386.0.html
 
+### La is a Lossless Audio compression program
+
+* Website: http://www.lossless-audio.com/
+* Downloads: http://www.lossless-audio.com/download.htm
+* 0.4b: http://www.lossless-audio.com/La04b.exe
+
 ### Nero AAC is a high-quality LC and HE AAC codec
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Nero_AAC
