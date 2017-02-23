@@ -13,3 +13,11 @@
 * Website: https://www.iis.fraunhofer.de/
 * Website: https://www.poikosoft.com/help/encoder-versions
 * Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
+
+### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
+* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
+* Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
