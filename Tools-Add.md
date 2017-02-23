@@ -1,6 +1,7 @@
 ### dcaenc is an open-source implementation of the DTS Coherent Acoustics codec
 
 * Website: http://aepatrakov.narod.ru/index/0-2
+* Sources: https://gitlab.com/patrakov/dcaenc
 * Sources: https://github.com/filler56789/ffdcaenc-2
 * Forum: http://forum.doom9.org/showthread.php?p=1752981#post1752981
 * Forum: http://forum.doom9.org/showthread.php?t=170952
