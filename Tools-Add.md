@@ -34,5 +34,3 @@
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
 * Website: https://speex.org/
 * Downloads: https://speex.org/downloads/
-
-http://wiki.hydrogenaud.io/index.php?title=Category:Codecs
