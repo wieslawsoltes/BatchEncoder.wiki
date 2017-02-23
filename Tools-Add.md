@@ -21,3 +21,10 @@
 * Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
 * Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
 * Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
+
+### eac3to - audio conversion tool
+
+* Wiki: https://en.wikibooks.org/wiki/Eac3to
+* Forum: http://forum.doom9.org/showthread.php?t=125966
+* Downloads: http://forum.doom9.org/showthread.php?t=125966
+* eac3to v3.31: http://madshi.net/eac3to.zip
