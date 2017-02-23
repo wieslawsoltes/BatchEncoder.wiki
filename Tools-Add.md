@@ -14,6 +14,7 @@
 * Website: https://www.iis.fraunhofer.de/
 * Website: https://www.poikosoft.com/help/encoder-versions
 * Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
+* Forum: http://forum.videohelp.com/threads/370412-Looking-for-an-AAC-LC-encoder-from-Frauenhofer
 
 ### eac3to - audio conversion tool
 
