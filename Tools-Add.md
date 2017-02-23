@@ -28,3 +28,9 @@
 * Forum: http://forum.doom9.org/showthread.php?t=125966
 * Downloads: http://forum.doom9.org/showthread.php?t=125966
 * eac3to v3.31: http://madshi.net/eac3to.zip
+
+### Speex: A Free Codec For Free Speech
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
+* Website: https://speex.org/
+* Downloads: https://speex.org/downloads/
