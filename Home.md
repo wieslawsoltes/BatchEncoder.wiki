@@ -3,6 +3,7 @@ BatchEncoder is an audio files conversion software.
 * [About](https://github.com/wieslawsoltes/BatchEncoder/wiki/About)
 * [Badges](https://github.com/wieslawsoltes/BatchEncoder/wiki/Badges)
 * [Build](https://github.com/wieslawsoltes/BatchEncoder/wiki/Build)
+* [Changelog](https://github.com/wieslawsoltes/BatchEncoder/wiki/Changelog)
 * [CI-Builds](https://github.com/wieslawsoltes/BatchEncoder/wiki/CI-Builds)
 * [Configuration-files](https://github.com/wieslawsoltes/BatchEncoder/wiki/Configuration-files)
 * [Decoders](https://github.com/wieslawsoltes/BatchEncoder/wiki/Decoders)
