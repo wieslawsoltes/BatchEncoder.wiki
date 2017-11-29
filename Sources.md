@@ -1,0 +1,1 @@
+Sources are available in the [git source code repository](https://github.com/wieslawsoltes/BatchEncoder/).
