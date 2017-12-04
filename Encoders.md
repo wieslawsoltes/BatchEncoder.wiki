@@ -1,17 +1,17 @@
 | Name         | Extension  | Version         | Executable        | In Pipe  | Out Pipe | Progress function                 |
 |--------------|------------|-----------------|-------------------|----------|----------|-----------------------------------|
 | SSRC         | WAV        | 1.33            | ssrc.exe          | no       | no       | GetProgress_SsrcEnc.progress      |
-| LAME         | MP3        | 3.99.5          | lame.exe          | yes      | yes      | GetProgress_LameEnc.progress      |
+| LAME         | MP3        | 3.100           | lame.exe          | yes      | yes      | GetProgress_LameEnc.progress      |
 | MPCENC       | MPC        | 1.30.0          | mpcenc.exe        | yes      | no       | GetProgress_MpcEnc.progress       |
 | FAAC         | AAC        | 1.28-mod        | faac.exe          | yes      | no       | GetProgress_FaacEnc.progress      |
-| QAAC         | AAC        | 2.62            | qaac.exe          | yes      | no       | GetProgress_QaacEnc.progress      |
-| QAAC         | M4A        | 2.62            | qaac.exe          | yes      | no       | GetProgress_QaacEnc.progress      |
+| QAAC         | AAC        | 2.64            | qaac.exe          | yes      | no       | GetProgress_QaacEnc.progress      |
+| QAAC         | M4A        | 2.64            | qaac.exe          | yes      | no       | GetProgress_QaacEnc.progress      |
 | NEROAACENC   | M4A        | 1.5.4           | neroAacEnc.exe    | yes      | no       | - none -                          |
 | NEROAACENC   | MP4        | 1.5.4           | neroAacEnc.exe    | yes      | no       | - none -                          |
 | OPUSENC      | OPUS       | 1.2-alpha       | opusenc.exe       | yes      | no       | GetProgress_OpusEnc.progress      |
 | OGGENC       | OGG        | 2.88            | oggenc2.exe       | yes      | no       | GetProgress_OggEnc.progress       |
 | AFTEN        | AC3        | git-2009122     | aften.exe         | yes      | no       | GetProgress_AftenEnc.progress     |
-| FFMPEG       | AC3        | 3.2.2           | ffmpeg.exe        | yes      | yes      | - none -                          |
+| FFMPEG       | AC3        | 3.4             | ffmpeg.exe        | yes      | yes      | - none -                          |
 | FLAC         | FLAC       | 1.3.2           | flac.exe          | yes      | no       | GetProgress_FlacEnc.progress      |
 | WAVPACK      | WV         | 5.0.0           | wavpack.exe       | no       | no       | GetProgress_WavPackEnc.progress   |
 | LA           | LA         | 0.4b            | la.exe            | yes      | no       | GetProgress_LaEnc.progress        |
