@@ -6,8 +6,11 @@ Files extensions:
 
 * .xml - Any configuration file
 * .options - Program options
-* .formats - Encoder and decoder formats
-* .presets - Predefined format presets
+* .formats - Encoder and decoder formats definition
+* .format - Encoder and decoder format definition
+* .presets - Predefined format presets definition
+* .tools - Encoder and decoder tools definition
+* .tool - Encoder and decoder tool definition
 * .items - Input file items
 * .progress - Progress function Lua scripts
 * .language - Language translation strings
