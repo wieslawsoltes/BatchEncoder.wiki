@@ -161,3 +161,10 @@
 * Forum: https://hydrogenaud.io/index.php/topic,103235.0.html
 * Downloads: https://github.com/filler56789/ffdcaenc-2/releases
 * ffdcaenc v.2.1.3: https://github.com/filler56789/ffdcaenc-2/files/299448/ffdcaenc.zip
+
+### eac3to - audio conversion tool
+
+* Wiki: https://en.wikibooks.org/wiki/Eac3to
+* Forum: http://forum.doom9.org/showthread.php?t=125966
+* Downloads: http://forum.doom9.org/showthread.php?t=125966
+* eac3to v3.34: http://madshi.net/eac3to.zip
