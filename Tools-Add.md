@@ -17,13 +17,6 @@
 * Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
 * Forum: http://forum.videohelp.com/threads/370412-Looking-for-an-AAC-LC-encoder-from-Frauenhofer
 
-### eac3to - audio conversion tool
-
-* Wiki: https://en.wikibooks.org/wiki/Eac3to
-* Forum: http://forum.doom9.org/showthread.php?t=125966
-* Downloads: http://forum.doom9.org/showthread.php?t=125966
-* eac3to v3.31: http://madshi.net/eac3to.zip
-
 ### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
