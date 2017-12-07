@@ -38,3 +38,4 @@
 |-------------------|-------------------------------|
 | F7                | Configure Presets             |
 | F8                | Configure Formats             |
+| F10               | Configure Tools               |
