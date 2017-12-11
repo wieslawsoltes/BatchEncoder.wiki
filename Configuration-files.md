@@ -1,6 +1,6 @@
 * Program configuration files are stored in `%appdata%\BatchEncoder` folder for installed version.
 * Downloaded tool are stored in `%appdata%\BatchEncoder\tools` folder for installed version.
-* To enable portable mode create empty file name `BatchEncoder.portable` in same directory as `BatchEncoder.exe` file.
+* To enable portable mode create empty file `BatchEncoder.portable` in same directory as `BatchEncoder.exe` file.
 * Program configuration files are stored in `.\BatchEncoder` folder for portable version.
 * Downloaded tool are stored in `.\BatchEncoder\tools` folder for portable version.
 * System registry is not used to store program settings. 
