@@ -1,3 +1,10 @@
+### AvsDec - Decode avisynth audio stream to raw audio file.
+
+* Website: https://github.com/wieslawsoltes/AvsDec
+* Sources: https://github.com/wieslawsoltes/AvsDec
+* Windows(64bit) 1.0: https://github.com/wieslawsoltes/AvsDec/releases/download/1.0/AvsDec-1.0-Win32.zip
+* Windows(32bit) 1.0: https://github.com/wieslawsoltes/AvsDec/releases/download/1.0/AvsDec-1.0-x64.zip
+
 ### SSRC - High Quality Audio Sampling Rate Converter
 
 * Website: http://shibatch.sourceforge.net/
