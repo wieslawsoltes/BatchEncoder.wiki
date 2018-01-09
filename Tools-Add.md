@@ -13,6 +13,7 @@
 * Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
 * Forum: http://forum.videohelp.com/threads/370412-Looking-for-an-AAC-LC-encoder-from-Frauenhofer
 * Forum: http://forum.doom9.org/showthread.php?t=161806
+* Downloads: https://github.com/tmkk/fhgaacenc/downloads
 * Downloads: https://hydrogenaud.io/index.php?action=dlattach;topic=89518.0;attach=6623
 
 ### Speex: A Free Codec For Free Speech
