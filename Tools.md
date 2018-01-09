@@ -2,8 +2,8 @@
 
 * Website: https://github.com/wieslawsoltes/rewavi
 * Sources: https://github.com/wieslawsoltes/rewavi
-* Windows(64bit) 0.04: https://github.com/wieslawsoltes/rewavi/releases/download/0.04/rewavi-0.04-x64.zip
-* Windows(32bit) 0.04: https://github.com/wieslawsoltes/rewavi/releases/download/0.04/rewavi-0.04-Win32.zip
+* Windows(64bit) 0.05: https://github.com/wieslawsoltes/rewavi/releases/download/0.05/rewavi-0.05-x64.zip
+* Windows(32bit) 0.05: https://github.com/wieslawsoltes/rewavi/releases/download/0.05/rewavi-0.05-Win32.zip
 
 ### AvsDec - Decode avisynth audio stream to raw audio file.
 
