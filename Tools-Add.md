@@ -22,6 +22,14 @@
 * libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w32-setup.exe
 * libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w64-setup.exe
 
+### SoX is the Swiss Army Knife of sound processing utilities.
+
+* Website: http://sox.sourceforge.net/Main/HomePage
+* Sources: https://sourceforge.net/projects/sox/
+* Downloads: https://sourceforge.net/projects/sox/files/sox/
+* Usage: http://sox.sourceforge.net/sox.html
+* sox 14.4.2 : https://sourceforge.net/projects/sox/files/sox/14.4.2/sox-14.4.2-win32.zip/download
+
 ### FhG FDK AAC encoder
 
 * Website: https://www.iis.fraunhofer.de/
