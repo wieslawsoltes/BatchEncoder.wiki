@@ -20,5 +20,6 @@
 | TTA          | TTA        | 2.3             | tta.exe           | yes      | no       | GetProgress_TtaEnc.progress       |
 | TAKC         | TAK        | 2.3.0           | takc.exe          | yes      | no       | - none -                          |
 | FFDCAENC     | DTS        | 2.1.3           | ffdcaenc.exe      | yes      | yes      | GetProgress_FFdcaEnc.progress     |
-| EAC3TO       | AC3        | 3.34            | eac3to.exe        | no      | no        | GetProgress_Eac3toEnc             |
-| EAC3TO       | DTS        | 3.34            | eac3to.exe        | no      | no        | GetProgress_Eac3toEnc             |
+| EAC3TO       | AC3        | 3.34            | eac3to.exe        | no       | no       | GetProgress_Eac3toEnc             |
+| EAC3TO       | DTS        | 3.34            | eac3to.exe        | no       | no       | GetProgress_Eac3toEnc             |
+| REFALAC      | M4A        | 1.64            | refalac.exe       | yes      | no       | GetProgress_RefalacEnc.progress   |
