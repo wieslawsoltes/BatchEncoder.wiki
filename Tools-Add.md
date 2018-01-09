@@ -1,3 +1,19 @@
+### twolame - an optimised MPEG Audio Layer 2 (MP2) encoder
+
+* Website: http://www.twolame.org/
+* Sources: https://github.com/njh/twolame
+* Downloads: http://www.rarewares.org/mp3-others.php#twolame
+* Usage: http://www.twolame.org/doc/twolame.1.html
+* twoLame 0.3.13 : http://www.rarewares.org/files/mp3/twolame0.3.13.zip
+
+### FhG FDK AAC encoder
+
+* Website: https://www.iis.fraunhofer.de/
+* Website: https://www.poikosoft.com/help/encoder-versions
+* Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
+* Forum: http://forum.videohelp.com/threads/370412-Looking-for-an-AAC-LC-encoder-from-Frauenhofer
+* Forum: http://forum.doom9.org/showthread.php?t=161806
+
 ### Speex: A Free Codec For Free Speech
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
@@ -9,13 +25,6 @@
 * Wiki: https://en.wikipedia.org/wiki/Codec2
 * Website: http://www.rowetel.com/?page_id=452
 * Sources: https://sourceforge.net/p/freetel/code/HEAD/tree/
-
-### FhG FDK AAC encoder
-
-* Website: https://www.iis.fraunhofer.de/
-* Website: https://www.poikosoft.com/help/encoder-versions
-* Forum: https://hydrogenaud.io/index.php/topic,95989.175.html
-* Forum: http://forum.videohelp.com/threads/370412-Looking-for-an-AAC-LC-encoder-from-Frauenhofer
 
 ### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
 
