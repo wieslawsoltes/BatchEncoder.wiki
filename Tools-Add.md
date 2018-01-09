@@ -51,6 +51,12 @@
 * Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
 * Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
 
+### WMAEncode is a command-line WMA encoder
+
+* Sources: https://hydrogenaud.io/index.php?action=dlattach;topic=90519.0;attach=8142
+* WMAEncode_0.2.9c : https://hydrogenaud.io/index.php?action=dlattach;topic=90519.0;attach=8141
+* Forum: https://hydrogenaud.io/index.php/topic,90519.0.html
+
 ### Speex: A Free Codec For Free Speech
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
