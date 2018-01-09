@@ -46,6 +46,7 @@
 ### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
+* Sources: https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10349
 * lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
 * Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
 * Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
