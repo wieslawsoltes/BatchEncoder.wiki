@@ -6,14 +6,6 @@
 * Usage: http://www.twolame.org/doc/twolame.1.html
 * twoLame 0.3.13 : http://www.rarewares.org/files/mp3/twolame0.3.13.zip
 
-### refalac is a win32 command line ALAC encoder/decoder based on open source reference implementation by Apple
-
-* Website: https://sites.google.com/site/qaacpage/home
-* Command-line: https://github.com/nu774/qaac/wiki/refalac-usage
-* Sources: https://github.com/nu774/qaac
-* Downloads: https://sites.google.com/site/qaacpage/cabinet
-* qaac_2.64: https://sites.google.com/site/qaacpage/cabinet/qaac_2.64.zip?attredirects=0&d=1
-
 ### Libsndfile is a C library for reading and writing files containing sampled sound
 
 * Website: http://www.mega-nerd.com/libsndfile/
