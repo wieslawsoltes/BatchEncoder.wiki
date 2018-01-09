@@ -49,7 +49,6 @@
 * Sources: https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10349
 * lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
 * Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
-* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
 * Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
 
 ### Speex: A Free Codec For Free Speech
