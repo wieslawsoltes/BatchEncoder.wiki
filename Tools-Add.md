@@ -19,8 +19,8 @@
 * Website: http://www.mega-nerd.com/libsndfile/
 * Sources: https://github.com/erikd/libsndfile/
 * Downloads: http://www.mega-nerd.com/libsndfile/#Download
-* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.27-w32.zip
-* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.27-w64.zip
+* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w32.zip
+* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w64.zip
 * libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w32-setup.exe
 * libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w64-setup.exe
 
