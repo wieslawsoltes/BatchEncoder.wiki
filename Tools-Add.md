@@ -14,6 +14,14 @@
 * Downloads: https://sites.google.com/site/qaacpage/cabinet
 * qaac_2.64: https://sites.google.com/site/qaacpage/cabinet/qaac_2.64.zip?attredirects=0&d=1
 
+### Libsndfile is a C library for reading and writing files containing sampled sound
+
+* Website: http://www.mega-nerd.com/libsndfile/
+* Sources: https://github.com/erikd/libsndfile/
+* Downloads: http://www.mega-nerd.com/libsndfile/#Download
+* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w32-setup.exe
+* libsndfile-1.0.28: http://www.mega-nerd.com/libsndfile/files/libsndfile-1.0.28-w64-setup.exe
+
 ### FhG FDK AAC encoder
 
 * Website: https://www.iis.fraunhofer.de/
