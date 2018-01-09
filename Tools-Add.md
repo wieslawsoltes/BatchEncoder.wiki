@@ -43,6 +43,14 @@
 * fhgaacenc_20110714: https://hydrogenaud.io/index.php?action=dlattach;topic=89518.0;attach=6623
 * fhgaacenc-20120624: https://github.com/downloads/tmkk/fhgaacenc/fhgaacenc-20120624.zip
 
+### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
+
+* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
+* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
+* Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
+* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
+
 ### Speex: A Free Codec For Free Speech
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
@@ -54,11 +62,3 @@
 * Wiki: https://en.wikipedia.org/wiki/Codec2
 * Website: http://www.rowetel.com/?page_id=452
 * Sources: https://sourceforge.net/p/freetel/code/HEAD/tree/
-
-### lossyWAV is a free, lossy pre-processor for PCM audio contained in the WAV file format
-
-* Wiki: http://wiki.hydrogenaud.io/index.php?title=LossyWAV
-* lossyWAV_v1.4.2 : https://hydrogenaud.io/index.php?action=dlattach;topic=112649.0;attach=10350
-* Forum: https://hydrogenaud.io/index.php/topic,112649.0.html
-* Forum: https://hydrogenaud.io/index.php/topic,107081.0.html
-* Forum: https://hydrogenaud.io/index.php/topic,109239.0.html
