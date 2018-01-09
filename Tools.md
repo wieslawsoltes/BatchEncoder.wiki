@@ -1,3 +1,11 @@
+### refalac is a win32 command line ALAC encoder/decoder based on open source reference implementation by Apple
+
+* Website: https://sites.google.com/site/qaacpage/home
+* Command-line: https://github.com/nu774/qaac/wiki/refalac-usage
+* Sources: https://github.com/nu774/qaac
+* Downloads: https://sites.google.com/site/qaacpage/cabinet
+* qaac_2.64: https://sites.google.com/site/qaacpage/cabinet/qaac_2.64.zip?attredirects=0&d=1
+
 ### rewavi - tool of extract PCM audio stream from avi file.
 
 * Website: https://github.com/wieslawsoltes/rewavi
