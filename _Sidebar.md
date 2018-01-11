@@ -32,3 +32,5 @@
 	 - [Build](https://github.com/wieslawsoltes/BatchEncoder/wiki/Build)
 	 - [Badges](https://github.com/wieslawsoltes/BatchEncoder/wiki/Badges)
 	 - [Changelog](https://github.com/wieslawsoltes/BatchEncoder/wiki/Changelog)
+* Usage
+	 - [twolame-0.3.13]https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-twolame-0.3.13
