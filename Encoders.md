@@ -23,3 +23,4 @@
 | EAC3TO       | AC3        | 3.34            | eac3to.exe        | no       | no       | GetProgress_Eac3toEnc             |
 | EAC3TO       | DTS        | 3.34            | eac3to.exe        | no       | no       | GetProgress_Eac3toEnc             |
 | REFALAC      | M4A        | 1.64            | refalac.exe       | yes      | no       | GetProgress_RefalacEnc.progress   |
+| TWOLAME      | MP2        | 0.3.13          | twolame.exe       | no       | no       | GetProgress_TwoLAME.progress      |
