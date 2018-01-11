@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/wieslawsoltes/BatchEncoder/wiki)
+* [Home](https://github.com/wieslawsoltes/BatchEncoder/wiki)
 * About
 	 - [About](https://github.com/wieslawsoltes/BatchEncoder/wiki/About)
 	 - [Features](https://github.com/wieslawsoltes/BatchEncoder/wiki/Features)
