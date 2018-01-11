@@ -1,11 +1,3 @@
-### twolame - an optimised MPEG Audio Layer 2 (MP2) encoder
-
-* Website: http://www.twolame.org/
-* Sources: https://github.com/njh/twolame
-* Downloads: http://www.rarewares.org/mp3-others.php#twolame
-* Usage: http://www.twolame.org/doc/twolame.1.html
-* twoLame 0.3.13 : http://www.rarewares.org/files/mp3/twolame0.3.13.zip
-
 ### Libsndfile is a C library for reading and writing files containing sampled sound
 
 * Website: http://www.mega-nerd.com/libsndfile/
