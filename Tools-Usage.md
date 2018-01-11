@@ -1,5 +1,6 @@
 - [aften-git20091226](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-aften-git20091226)
 - [aften-long-git20091226](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-aften-long-git20091226)
+- [sndfile-convert-1.0.28](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-sndfile-convert-1.0.28)
 - [sox-14.4.2](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-sox-14.4.2)
 - [twolame-0.3.13](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-twolame-0.3.13)
 - [WMAEncode-0.2.9c](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-WMAEncode-0.2.9c)
