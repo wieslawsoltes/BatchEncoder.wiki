@@ -1,0 +1,1 @@
+BatchEncoder (Audio Conversion GUI) is licensed under the [MIT license](LICENSE.TXT).
