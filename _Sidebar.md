@@ -27,10 +27,9 @@
 	 - [Tool-downloads](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tool-downloads)
 	 - [Tools](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools)
 	 - [Tools-Add](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Add)
+	 - [Tools-Usage](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Usage)
 * Development
 	 - [Sources](https://github.com/wieslawsoltes/BatchEncoder/wiki/Sources)
 	 - [Build](https://github.com/wieslawsoltes/BatchEncoder/wiki/Build)
 	 - [Badges](https://github.com/wieslawsoltes/BatchEncoder/wiki/Badges)
 	 - [Changelog](https://github.com/wieslawsoltes/BatchEncoder/wiki/Changelog)
-* Usage
-	 - [twolame-0.3.13](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-twolame-0.3.13)
