@@ -1,3 +1,4 @@
 - [aften-git20091226](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-aften-git20091226)
 - [aften-long-git20091226](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-aften-long-git20091226)
 - [twolame-0.3.13](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-twolame-0.3.13)
+- [WMAEncode-0.2.9c](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-WMAEncode-0.2.9c)
