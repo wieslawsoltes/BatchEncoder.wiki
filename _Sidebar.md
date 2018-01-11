@@ -22,12 +22,12 @@
 	 - [Language-Editor](https://github.com/wieslawsoltes/BatchEncoder/wiki/Language-Editor)
 	 - [Troubleshooting](https://github.com/wieslawsoltes/BatchEncoder/wiki/Troubleshooting)
 * Tools
+	 - [Tools](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools)
 	 - [Encoders](https://github.com/wieslawsoltes/BatchEncoder/wiki/Encoders)
 	 - [Decoders](https://github.com/wieslawsoltes/BatchEncoder/wiki/Decoders)
-	 - [Tool-downloads](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tool-downloads)
-	 - [Tools](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools)
-	 - [Tools-Add](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Add)
-	 - [Tools-Usage](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Usage)
+	 - [Downloads](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tool-downloads)
+	 - [Usage](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Usage)
+	 - [Add](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tools-Add)
 * Development
 	 - [Sources](https://github.com/wieslawsoltes/BatchEncoder/wiki/Sources)
 	 - [Build](https://github.com/wieslawsoltes/BatchEncoder/wiki/Build)
