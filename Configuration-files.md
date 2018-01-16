@@ -16,7 +16,7 @@ Files extensions:
 * .tools - Encoder and decoder tools definition
 * .tool - Encoder and decoder tool definition
 * .items - Input file items
-* .progress - Progress function Lua scripts
+* .lua - Lua scripts (e.g. progress function)
 * .language - Language translation strings
 
 Use only UTF-8 compatible text editors (e.g. Notepad) to edit xml configuration files.
