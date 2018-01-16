@@ -5,9 +5,9 @@
 
 ### Download Mirrors
 
-http://www.softpedia.com/get/Multimedia/Audio/Audio-CD-Rippers-Encoders/BatchEncoder.shtml
-http://www.softpedia.com/get/Multimedia/Video/Encoders-Converter-DIVX-Related/Portable-BatchEncoder.shtml
-http://download.komputerswiat.pl/muzyka-i-wideo/konwersja-audio-wideo/batchencoder
-https://www.videohelp.com/software/BatchEncoder
-http://portable.info.pl/batchencoder-portable/
-http://www.majorgeeks.com/files/details/batchencoder.html
+* http://www.softpedia.com/get/Multimedia/Audio/Audio-CD-Rippers-Encoders/BatchEncoder.shtml
+* http://www.softpedia.com/get/Multimedia/Video/Encoders-Converter-DIVX-Related/Portable-BatchEncoder.shtml
+* http://download.komputerswiat.pl/muzyka-i-wideo/konwersja-audio-wideo/batchencoder
+* https://www.videohelp.com/software/BatchEncoder
+* http://portable.info.pl/batchencoder-portable/
+* http://www.majorgeeks.com/files/details/batchencoder.html
