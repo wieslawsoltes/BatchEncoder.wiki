@@ -70,6 +70,7 @@
 
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Opus
 * Website: https://opus-codec.org/
+* Sources: https://github.com/xiph/opus
 * Recommended settings: https://wiki.xiph.org/Opus_Recommended_Settings
 * Downloads: https://sourceforge.net/projects/muldersoft/files/Opus%20Tools/
 * opus-tools.2016-11-04: https://sourceforge.net/projects/muldersoft/files/Opus%20Tools/opus-tools.2016-11-04.zip/download
@@ -109,6 +110,7 @@
 
 * Website: https://xiph.org/flac/index.html
 * Downloads: https://xiph.org/flac/download.html
+* Sources: https://github.com/xiph/flac
 * flac-1.3.2: http://downloads.xiph.org/releases/flac/flac-1.3.2-win.zip
 
 ### WavPack is audio compression format providing lossless, high-quality lossy, and a unique hybrid compression
