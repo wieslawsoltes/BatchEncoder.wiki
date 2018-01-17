@@ -1,3 +1,7 @@
+### fdkaac - command line frontend for libfdk-aac encoder
+
+* Sources: https://github.com/nu774/fdkaac
+
 ### Libsndfile is a C library for reading and writing files containing sampled sound
 
 * Website: http://www.mega-nerd.com/libsndfile/
