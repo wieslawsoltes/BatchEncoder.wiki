@@ -46,6 +46,7 @@
 * Wiki: http://wiki.hydrogenaud.io/index.php?title=Speex
 * Website: https://speex.org/
 * Downloads: https://speex.org/downloads/
+* Sources: https://github.com/xiph/speex
 
 ### Codec2 is a low-bitrate speech audio codec
 
