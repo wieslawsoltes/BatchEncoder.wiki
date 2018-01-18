@@ -8,6 +8,7 @@
 * General
 	 - [Support](https://github.com/wieslawsoltes/BatchEncoder/wiki/Support)
 	 - [Download](https://github.com/wieslawsoltes/BatchEncoder/wiki/Download)
+	 - [Previous versions](https://github.com/wieslawsoltes/BatchEncoder/wiki/Previous-Versions)
 	 - [System requirements](https://github.com/wieslawsoltes/BatchEncoder/wiki/System-requirements)
 	 - [CI Builds](https://github.com/wieslawsoltes/BatchEncoder/wiki/CI-Builds)
 	 - [Mirrors](https://github.com/wieslawsoltes/BatchEncoder/wiki/Mirrors)
