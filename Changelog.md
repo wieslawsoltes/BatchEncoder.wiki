@@ -1,6 +1,7 @@
 ### Version 3.1
 
 - Auto select tool in configure tools dialog.
+- Improved configuration files loading and saving.
 
 ### Version 3.0
 
