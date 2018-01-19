@@ -6,9 +6,9 @@
 	 - [License](https://github.com/wieslawsoltes/BatchEncoder/wiki/License)
 	 - [Links](https://github.com/wieslawsoltes/BatchEncoder/wiki/Links)
 * General
-	 - [Support](https://github.com/wieslawsoltes/BatchEncoder/wiki/Support)
 	 - [Download](https://github.com/wieslawsoltes/BatchEncoder/wiki/Download)
 	 - [Changelog](https://github.com/wieslawsoltes/BatchEncoder/wiki/Changelog)
+	 - [Support](https://github.com/wieslawsoltes/BatchEncoder/wiki/Support)
 	 - [Previous versions](https://github.com/wieslawsoltes/BatchEncoder/wiki/Previous-Versions)
 	 - [System requirements](https://github.com/wieslawsoltes/BatchEncoder/wiki/System-requirements)
 	 - [CI Builds](https://github.com/wieslawsoltes/BatchEncoder/wiki/CI-Builds)
