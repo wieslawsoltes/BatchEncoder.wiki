@@ -3,6 +3,7 @@
 - Auto select tool in configure tools dialog.
 - Added validation for loaded configuration files.
 - Improved configuration files loading and saving.
+- Fixed $OPTIONS not being set properly.
 
 ### Version 3.0
 
