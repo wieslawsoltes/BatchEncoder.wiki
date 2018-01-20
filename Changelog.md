@@ -1,9 +1,11 @@
 ### Version 3.1
 
-- Auto select tool in configure tools dialog.
+- Added auto select tool in configure tools dialog.
 - Added validation for loaded configuration files.
 - Improved configuration files loading and saving.
 - Fixed $OPTIONS not being set properly.
+- Fixed delete all items crash in formats dialog.
+- Fixed delete all items crash in tools dialog.
 
 ### Version 3.0
 
