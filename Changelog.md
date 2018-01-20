@@ -1,5 +1,7 @@
 ### Version 3.2
 
+- Added try to download tools option.
+- Added tools utilities class.
 - Refactored worker class.
 
 ### Version 3.1
