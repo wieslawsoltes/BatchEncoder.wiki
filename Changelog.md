@@ -1,3 +1,7 @@
+### Version 3.2
+
+- Refactored worker class.
+
 ### Version 3.1
 
 - Added auto select tool in configure tools dialog.
