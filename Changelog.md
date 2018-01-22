@@ -3,6 +3,8 @@
 - Added try to download tools option.
 - Added tools utilities class.
 - Refactored worker class.
+- Using std::map container.
+- Using std::vector container.
 
 ### Version 3.1
 
