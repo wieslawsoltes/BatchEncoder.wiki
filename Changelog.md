@@ -1,5 +1,6 @@
 ### Version 3.2
 
+- Using virtual list for items.
 - Added try to download tools option.
 - Added tools utilities class.
 - Refactored worker class.
