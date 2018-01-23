@@ -1,6 +1,7 @@
 ### Version 3.2
 
 - Using virtual list for items.
+- Improved performance of loading and saving items.
 - Added try to download tools option.
 - Added tools utilities class.
 - Added toggle selected items using space key.
