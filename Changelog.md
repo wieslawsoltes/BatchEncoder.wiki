@@ -3,6 +3,8 @@
 - Using virtual list for items.
 - Added try to download tools option.
 - Added tools utilities class.
+- Added toggle selected items using space key.
+- Added items list search using keyboard.
 - Refactored worker class.
 - Using std::map container.
 - Using std::vector container.
