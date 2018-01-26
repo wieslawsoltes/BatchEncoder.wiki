@@ -1,4 +1,4 @@
-### Version 3.2
+### Version 4.0
 
 - Using virtual list for items.
 - Improved performance of loading and saving items.
@@ -9,6 +9,8 @@
 - Refactored worker class.
 - Using std::map container.
 - Using std::vector container.
+- Use std::wstring instead of CString.
+- Try to find x86 tool if x64 was not found on x64 platforms.
 
 ### Version 3.1
 
