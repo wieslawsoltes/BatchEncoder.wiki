@@ -7,6 +7,7 @@
 - Added toggle selected items using space key.
 - Added items list search using keyboard.
 - Refactored worker class.
+- Added separate core project.
 - Using std::map container.
 - Using std::vector container.
 - Use std::wstring instead of CString.
