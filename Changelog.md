@@ -14,6 +14,8 @@
 - Using std::vector container.
 - Use std::wstring instead of CString.
 - Try to find x86 tool if x64 was not found on x64 platforms.
+- Using std::thread for threading.
+- Using std::mutex for syncing.
 
 ### Version 3.1
 
