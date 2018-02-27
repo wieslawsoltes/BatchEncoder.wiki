@@ -2,6 +2,7 @@
 
 - Using virtual list for items.
 - Improved performance of loading and saving items.
+- Improved performance of removing items.
 - Changed and improved output path format.
 - Added try to download tools option.
 - Added tools utilities class.
