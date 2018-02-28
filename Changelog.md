@@ -1,21 +1,23 @@
 ### Version 4.0
 
-- Using virtual list for items.
-- Improved performance of loading and saving items.
-- Improved performance of removing items.
-- Changed and improved output path format.
+- Added download tools automatically.
 - Added try to download tools option.
-- Added tools utilities class.
 - Added toggle selected items using space key.
 - Added items list search using keyboard.
-- Refactored worker class.
+- Changed output path format.
+- Added more variables for output path format.
+- Try to find x86 tool if x64 was not found on x64 platforms.
+- Improved performance of loading and saving items.
+- Improved performance of removing items.
+- Using virtual list for items.
+- Added tools utilities class.
 - Added separate core project.
+- Using std::wstring instead of CString.
 - Using std::map container.
 - Using std::vector container.
-- Use std::wstring instead of CString.
-- Try to find x86 tool if x64 was not found on x64 platforms.
 - Using std::thread for workers.
 - Using std::mutex for syncing workers.
+- Refactored worker classes.
 
 ### Version 3.1
 
