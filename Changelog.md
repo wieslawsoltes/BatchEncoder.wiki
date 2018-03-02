@@ -4,8 +4,9 @@
 - Added try to download tools option.
 - Added toggle selected items using space key.
 - Added items list search using keyboard.
-- Changed output path format.
-- Added more variables for output path format.
+- Changed output path variables.
+- Added more variables for output path.
+- Added relative output path support.
 - Try to find x86 tool if x64 was not found on x64 platforms.
 - Improved performance of loading and saving items.
 - Improved performance of removing items.
