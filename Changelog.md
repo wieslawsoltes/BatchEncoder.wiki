@@ -7,6 +7,7 @@
 - Changed output path variables.
 - Added more variables for output path.
 - Added relative output path support.
+- Added load and save output path patterns.
 - Try to find x86 tool if x64 was not found on x64 platforms.
 - Improved performance of loading and saving items.
 - Improved performance of removing items.
