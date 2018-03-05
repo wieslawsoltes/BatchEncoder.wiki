@@ -13,6 +13,7 @@
 - Improved performance of removing items.
 - Using virtual list for items.
 - Reduced memory usage.
+- Added basic logging support.
 - Added tools utilities class.
 - Added separate core project.
 - Using std::wstring instead of CString.
