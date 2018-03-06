@@ -12,6 +12,9 @@
 - Improved performance of loading and saving items.
 - Improved performance of removing items.
 - Using virtual list for items.
+- Using virtual list for presets.
+- Using virtual list for formats.
+- Using virtual list for tools.
 - Reduced memory usage.
 - Added basic logging support.
 - Added tools utilities class.
