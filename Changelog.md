@@ -11,7 +11,7 @@
 - Try to find x86 tool if x64 was not found on x64 platforms.
 - Improved performance of loading and saving items.
 - Improved performance of removing items.
-- Reduced the size of compiled application.
+- Reduced the size of an executable.
 - Using virtual list for items.
 - Using virtual list for presets.
 - Using virtual list for formats.
