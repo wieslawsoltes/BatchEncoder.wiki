@@ -26,6 +26,7 @@
 - Using std::thread for workers.
 - Using std::mutex for syncing workers.
 - Refactored worker classes.
+- Added unit tests.
 
 ### Version 3.1
 
