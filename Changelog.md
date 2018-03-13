@@ -8,6 +8,9 @@
 - Added more variables for output path.
 - Added relative output path support.
 - Added load and save output path patterns.
+- Automatically rename a file if it already exists.
+- Append copy suffix for newly added tool, format or preset.
+- Append copy suffix for duplicated tool, format or preset.
 - Try to find x86 tool if x64 was not found on x64 platforms.
 - Improved performance of loading and saving items.
 - Improved performance of removing items.
