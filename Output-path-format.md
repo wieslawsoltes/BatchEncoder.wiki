@@ -81,4 +81,235 @@ C:\\Converted\\$InputDir$\\$InputName$.$Ext$
 
 ### Examples
 
-`TODO`
+```
+Output: ""
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "relative\path"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: Current Directory + "\" + Output + "\" + Name + "." + Ext
+
+```
+
+```
+Output: "relative\path\"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: Current Directory + "\" + Output + Name + "." + Ext
+```
+
+```
+Output: "C:\Output"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\CustomName.ext"
+```
+
+```
+Output: "C:\Output\"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\CustomName.ext"
+```
+
+```
+Output: "$InputPath$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "$InputPath$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.ext"
+```
+
+```
+Output: "$inputpath$\$inputname$.$ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.ext"
+```
+
+```
+Output: "$InputPath$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "C:\Output\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\FileName.ext"
+```
+
+```
+Output: "$InputPath$\$Name$$InputExt$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.wav.ext"
+```
+
+```
+Output: "$InputPath$\$Name$$InputExt$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.WAV"
+Name:   "CustomName"
+Ext:    "EXT"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.wav.ext"
+```
+
+```
+Output: "C:\Output\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\CustomName.ext"
+```
+
+```
+Output: "C:\Output\$InputName$_converted.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\FileName_converted.ext"
+```
+
+```
+Output: "C:\Output\$Name$_converted.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\CustomName_converted.ext"
+```
+
+```
+Output: "C:\Output\$InputFolder[1]$\$InputFolder[0]$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\ArtistFolder\AlbumFolder\FileName.ext"
+```
+
+```
+Output: "C:\Output\$InputFolder[1]$\$InputFolder[0]$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "C:\Output\$InputFolder[0]$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\AlbumFolder\FileName.ext"
+```
+
+```
+Output: "C:\Output\$InputFolder[0]$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Output\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "$InputDrive$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\CustomName.ext"
+```
+
+```
+Output: "$InputDrive$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\FileName.ext"
+```
+
+```
+Output: "$InputDrive$\$InputDir$\Converted\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\Converted\CustomName.ext"
+```
+
+```
+Output: "$InputDrive$\$InputDir$\Converted\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\MusicFolder\ArtistFolder\AlbumFolder\Converted\FileName.ext"
+```
+
+```
+Output: "$InputDrive$\Converted\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Converted\CustomName.ext"
+```
+
+```
+Output: "$InputDrive$\Converted\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "C:\Converted\FileName.ext"
+```
+
+```
+Output: "D:\$InputDir$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "D:\MusicFolder\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "D:\$InputDir$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "D:\MusicFolder\ArtistFolder\AlbumFolder\FileName.ext"
+```
+
+```
+Output: "D:\Converted\$InputDir$\$Name$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "D:\Converted\MusicFolder\ArtistFolder\AlbumFolder\CustomName.ext"
+```
+
+```
+Output: "D:\Converted\$InputDir$\$InputName$.$Ext$"
+Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
+Name:   "CustomName"
+Ext:    "ext"
+Result: "D:\Converted\MusicFolder\ArtistFolder\AlbumFolder\FileName.ext"
+```
