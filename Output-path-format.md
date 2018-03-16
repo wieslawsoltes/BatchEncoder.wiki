@@ -1,19 +1,21 @@
 ### Variables
 
-* `$InputDrive$`
-* `$InputDir$`
-* `$InputName$`
-* `$InputExt$`
-* `$InputPath$`
-* `$InputFolder[index]$`
-* `$Name$`
-* `$Ext$`
+| Variable               | Description                                                           |
+|------------------------|-----------------------------------------------------------------------|
+| $InputDrive$           | Input file drive.                                                     |
+| $InputDir$             | Input file directory                                                  |
+| $InputName$            | Input file name.                                                      |
+| $InputExt$             | Input file extension.                                                 |
+| $InputPath$            | Full input path (Drive\Dir).                                          |
+| $InputFolder[index]$   | Input directory folders array                                         |
+| $Name$                 | Item name.                                                            |
+| $Ext$                  | Item extension (based on selected format).                            |
 
 You can also combine plain text with variables. The variables can be used multiple times.
 
 ### Defaults
 
-There are many possible output path configurations. Below are default output path configurations.
+There are many possible output path configurations. Below are the default configurations used by program. You can create your own by editing `Outputs.xml` configuration file or by using output path edit box.
 
 ```
 $InputPath$
