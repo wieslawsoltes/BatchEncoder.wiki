@@ -11,9 +11,9 @@
 
 You can also combine plain text with variables. The variables can be used multiple times.
 
-### Examples
+### Defaults
 
-There are many possible output path configurations, below are some common configuration.
+There are many possible output path configurations. Below are default output path configurations.
 
 ```
 $InputPath$
