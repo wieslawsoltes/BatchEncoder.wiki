@@ -95,7 +95,6 @@ Input:  "C:\MusicFolder\ArtistFolder\AlbumFolder\FileName.wav"
 Name:   "CustomName"
 Ext:    "ext"
 Result: Current Directory + "\" + Output + "\" + Name + "." + Ext
-
 ```
 
 ```
