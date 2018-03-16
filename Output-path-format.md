@@ -1,4 +1,4 @@
-Output path variables:
+### Variables
 
 * `$InputDrive$`
 * `$InputDir$`
@@ -9,9 +9,11 @@ Output path variables:
 * `$Name$`
 * `$Ext$`
 
-You can also combine plain text with above variables.
+You can also combine plain text with variables. The variables can be used multiple times.
 
-There are many possible `output path` configurations:
+### Examples
+
+There are many possible output path configurations, below are some common configuration.
 
 ```
 $InputPath$
