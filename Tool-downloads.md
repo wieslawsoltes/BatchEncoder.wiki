@@ -9,7 +9,7 @@ Open up a Powershell prompt and execute the download script:
 PS> .\download.ps1 -Path "Tools"
 ```
 
-For `download.ps1` script to work you need to place in the same directory `Tools.xml` file.
+For `download.ps1` script to work you need to place in the same directory `tools` folder.
 
 The `-Path` parameter is optional and if not provided the script will download to the current directory.
 
