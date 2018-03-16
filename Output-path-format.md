@@ -1,13 +1,13 @@
 Output path variables:
 
-* $InputDrive$
-* $InputDir$
-* $InputName$
-* $InputExt$
-* $InputPath$
-* $InputFolder[index]$
-* $Name$
-* $Ext$
+* `$InputDrive$`
+* `$InputDir$`
+* `$InputName$`
+* `$InputExt$`
+* `$InputPath$`
+* `$InputFolder[index]$`
+* `$Name$`
+* `$Ext$`
 
 You can also combine plain text with above variables.
 
