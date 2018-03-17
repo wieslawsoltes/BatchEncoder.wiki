@@ -24,4 +24,4 @@
 | EAC3TO       | DTS        | 3.34            | eac3to.exe        | no       | no       | GetProgress_Eac3toEnc             |
 | REFALAC      | M4A        | 1.64            | refalac.exe       | yes      | no       | GetProgress_RefalacEnc.lua        |
 | TWOLAME      | MP2        | 0.3.13          | twolame.exe       | no       | no       | GetProgress_TwoLAME.lua           |
-| WAVSPLIT     | AVS        | 2.4             | WavSplit.exe      | no       | no       | GetProgress_WavSplit.lua            |
+| WAVSPLIT     | AVS        | 2.5             | WavSplit.exe      | no       | no       | GetProgress_WavSplit.lua            |
