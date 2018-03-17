@@ -25,15 +25,15 @@
 
 * Website: https://github.com/wieslawsoltes/AvsDec
 * Sources: https://github.com/wieslawsoltes/AvsDec
-* Windows(64bit) 2.4: https://github.com/wieslawsoltes/AvsDec/releases/download/2.4/AvsDec-2.4-Win32-UNICODE.zip
-* Windows(32bit) 2.4: https://github.com/wieslawsoltes/AvsDec/releases/download/2.4/AvsDec-2.4-x64-UNICODE.zip
+* Windows(64bit) 2.5: https://github.com/wieslawsoltes/AvsDec/releases/download/2.5/AvsDec-2.5-Win32-UNICODE.zip
+* Windows(32bit) 2.5: https://github.com/wieslawsoltes/AvsDec/releases/download/2.5/AvsDec-2.5-x64-UNICODE.zip
 
 ### WavSplit - Split multi-channel WAV file into single channel WAV files.
 
 * Website: https://github.com/wieslawsoltes/AvsDec
 * Sources: https://github.com/wieslawsoltes/AvsDec
-* Windows(64bit) 2.4: https://github.com/wieslawsoltes/AvsDec/releases/download/2.4/WavSplit-2.4-Win32-UNICODE.zip
-* Windows(32bit) 2.4: https://github.com/wieslawsoltes/AvsDec/releases/download/2.4/WavSplit-2.4-x64-UNICODE.zip
+* Windows(64bit) 2.5: https://github.com/wieslawsoltes/AvsDec/releases/download/2.5/WavSplit-2.5-Win32-UNICODE.zip
+* Windows(32bit) 2.5: https://github.com/wieslawsoltes/AvsDec/releases/download/2.5/WavSplit-2.5-x64-UNICODE.zip
 
 ### SSRC - High Quality Audio Sampling Rate Converter
 
