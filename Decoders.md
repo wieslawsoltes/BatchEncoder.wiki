@@ -27,6 +27,6 @@
 | FFMPEG       | DTSHD      | 3.4             | ffmpeg.exe        | yes      | yes      | - none -                          |
 | FFMPEG       | TRUEHD     | 3.4             | ffmpeg.exe        | yes      | yes      | - none -                          |
 | FFMPEG       | MKA        | 3.4             | ffmpeg.exe        | yes      | yes      | - none -                          |
-| AVSDEC       | AVS        | 2.4             | AvsDec.exe        | no       | no       | GetProgress_AvsDec.lua            |
+| AVSDEC       | AVS        | 2.5             | AvsDec.exe        | no       | no       | GetProgress_AvsDec.lua            |
 | REWAVI       | AVS        | 0.06            | rewavi.exe        | no       | yes      | GetProgress_ReWaviDec.lua         |
 | REWAVI       | AVI        | 0.06            | rewavi.exe        | no       | yes      | GetProgress_ReWaviDec.lua         |
