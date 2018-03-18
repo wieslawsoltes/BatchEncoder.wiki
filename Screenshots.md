@@ -17,3 +17,7 @@
 # Configure tools
 
 ![Configure Tools](https://github.com/wieslawsoltes/BatchEncoder/blob/master/screenshots/ConfigureTools.png)
+
+# Edit paths
+
+![Edit paths](https://github.com/wieslawsoltes/BatchEncoder/blob/master/screenshots/EditPaths.png)
