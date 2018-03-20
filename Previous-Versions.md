@@ -10,3 +10,4 @@
 | 2.2       | 2018-01-09   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/batchencoder/2.2/total.svg)](https://github.com/wieslawsoltes/BatchEncoder/releases/tag/2.2)          |
 | 3.0       | 2018-01-17   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/batchencoder/3.0/total.svg)](https://github.com/wieslawsoltes/BatchEncoder/releases/tag/3.0)          |
 | 3.1       | 2018-01-20   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/batchencoder/3.1/total.svg)](https://github.com/wieslawsoltes/BatchEncoder/releases/tag/3.1)          |
+| 4.0       | 2018-03-20   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/batchencoder/4.0/total.svg)](https://github.com/wieslawsoltes/BatchEncoder/releases/tag/4.0)          |
