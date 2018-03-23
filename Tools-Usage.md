@@ -3,6 +3,8 @@
 - [AvsDec-2.3](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-AvsDec-2.3)
 - [AvsDec-2.5](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-AvsDec-2.5)
 - [eac3to-3.34](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-eac3to-3.34)
+- [faac-1.28](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-faac-1.28)
+- [faac-long-1.28](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-faac-long-1.28)
 - [fhgaacenc-20120624](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-fhgaacenc-20120624)
 - [refalac-1.64](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-refalac-1.64)
 - [rewavi-0.06](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-rewavi-0.06)
