@@ -11,6 +11,7 @@
 - [ffmpeg-long-3.4](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-ffmpeg-long-3.4)
 - [ffmpeg-full-3.4](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-ffmpeg-full-3.4)
 - [fhgaacenc-20120624](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-fhgaacenc-20120624)
+- [fhgaacenc-readme-20120624](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-fhgaacenc-readme-20120624)
 - [refalac-1.64](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-refalac-1.64)
 - [rewavi-0.06](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-rewavi-0.06)
 - [sndfile-convert-1.0.28](https://github.com/wieslawsoltes/BatchEncoder/wiki/Usage-sndfile-convert-1.0.28)
