@@ -1,4 +1,4 @@
-# Using-Qaac-Without-iTunes
+# Using qaac without iTunes
 
 Actually you don't have to install iTunes, you have to download it.
 
