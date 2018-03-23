@@ -15,7 +15,7 @@
 	 - [Mirrors](https://github.com/wieslawsoltes/BatchEncoder/wiki/Mirrors)
 * Help
 	 - [Getting-started](https://github.com/wieslawsoltes/BatchEncoder/wiki/Getting-started)
-	 - [Tutotials](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tutotials)
+	 - [Tutorials](https://github.com/wieslawsoltes/BatchEncoder/wiki/Tutorials)
 	 - [Videos](https://github.com/wieslawsoltes/BatchEncoder/wiki/Videos)
 	 - [Keyboard Shortcuts](https://github.com/wieslawsoltes/BatchEncoder/wiki/Keyboard-Shortcuts)
 	 - [Configuration files](https://github.com/wieslawsoltes/BatchEncoder/wiki/Configuration-files)
