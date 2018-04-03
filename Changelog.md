@@ -1,3 +1,7 @@
+### Version 4.1
+
+- Added missing Korean translations.
+
 ### Version 4.0
 
 - Added download tools automatically.
