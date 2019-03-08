@@ -1,1 +1,1 @@
-[Download](https://ci.appveyor.com/project/wieslawsoltes/batchencoder/build/artifacts) bleeding edge builds from the CI server.
+[Download](https://dev.azure.com/wieslawsoltes/GitHub/_build?definitionId=71) bleeding edge builds from the CI server.
