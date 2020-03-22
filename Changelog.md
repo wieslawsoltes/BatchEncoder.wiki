@@ -1,6 +1,7 @@
 ### Version 4.1
 
 - Added missing Korean translations.
+- Added Dutch translation.
 
 ### Version 4.0
 
