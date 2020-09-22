@@ -1,7 +1,12 @@
-### Version 4.1
+### Version 5.1
+
+- Added Simplified Chinese translation.
+
+### Version 5.0
 
 - Added missing Korean translations.
 - Added Dutch translation.
+- Update target toolkit and windows sdk.
 
 ### Version 4.0
 
